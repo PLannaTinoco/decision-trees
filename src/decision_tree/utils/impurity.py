@@ -244,7 +244,7 @@ if __name__ == "__main__":
     pure_set = [1, 1, 1, 1]
     assert abs(entropy(pure_set) - 0.0) < 1e-10, "Entropia de conjunto puro deve ser 0"
     assert abs(gini(pure_set) - 0.0) < 1e-10, "Gini de conjunto puro deve ser 0"
-    print("✓ Conjuntos puros corretos")
+    print("[OK] Conjuntos puros corretos")
     
     # Teste 2: Distribuição balanceada
     balanced_set = [1, 0, 1, 0]
@@ -253,7 +253,7 @@ if __name__ == "__main__":
     
     assert abs(entropy(balanced_set) - expected_entropy) < 1e-10, "Entropia balanceada incorreta"
     assert abs(gini(balanced_set) - expected_gini) < 1e-10, "Gini balanceado incorreto"
-    print("✓ Conjuntos balanceados corretos")
+    print("[OK] Conjuntos balanceados corretos")
     
     # Teste 3: Split perfeito
     parent = [1, 1, 0, 0]
@@ -265,7 +265,7 @@ if __name__ == "__main__":
     
     assert info_gain > 0.9, f"Ganho de informação muito baixo: {info_gain}"
     assert gini_reduction > 0.4, f"Redução de Gini muito baixa: {gini_reduction}"
-    print("✓ Splits perfeitos corretos")
+    print("[OK] Splits perfeitos corretos")
     
     # Teste 4: Split inútil (não melhora nada)
     useless_left = [1, 0]
@@ -273,7 +273,7 @@ if __name__ == "__main__":
     
     useless_gain = information_gain(parent, useless_left, useless_right)
     assert abs(useless_gain) < 1e-10, f"Split inútil deveria ter ganho 0: {useless_gain}"
-    print("✓ Splits inúteis detectados")
+    print("[OK] Splits inúteis detectados")
     
     # Teste 5: Razão de ganho com múltiplos ramos
     multi_parent = [1, 1, 0, 0, 1, 0]
@@ -281,7 +281,7 @@ if __name__ == "__main__":
     
     ratio = gain_ratio(multi_parent, multi_children)
     assert 0 <= ratio <= 1, f"Razão de ganho fora do intervalo [0,1]: {ratio}"
-    print("✓ Razão de ganho calculada")
+    print("[OK] Razão de ganho calculada")
     
     print("\nTodos os testes de impureza passaram!")
     

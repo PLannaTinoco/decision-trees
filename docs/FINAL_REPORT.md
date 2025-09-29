@@ -2,25 +2,25 @@
 
 Este projeto implementa do zero os algoritmos **ID3**, **C4.5** e **CART** para árvores de decisão, aplicados especificamente ao dataset Titanic. A biblioteca foi desenvolvida como uma implementação educacional completa, com código bem documentado e procedural.
 
-## 🎯 Objetivos Alcançados
+## Objetivos Alcançados
 
-✅ **Implementação completa dos três algoritmos**
+**Implementação completa dos três algoritmos**
 - **ID3**: Algoritmo clássico com ganho de informação para features categóricas
 - **C4.5**: Extensão do ID3 com gain ratio e suporte a features mistas
 - **CART**: Algoritmo moderno com splits binários e índice de Gini
 
-✅ **Estrutura modular e profissional**
+**Estrutura modular e profissional**
 - Organização em pacotes Python
 - Módulos de utilidades compartilhados
 - Interface padronizada (fit/predict)
 
-✅ **Funcionalidades avançadas**
+**Funcionalidades avançadas**
 - Preprocessamento automático do Titanic
 - Visualização de árvores (texto + gráficos)
 - Métricas detalhadas de avaliação
 - Relatórios comparativos automatizados
 
-## 📊 Resultados dos Experimentos
+## Resultados dos Experimentos
 
 ### Comparação Geral dos Algoritmos
 
@@ -32,12 +32,12 @@ Este projeto implementa do zero os algoritmos **ID3**, **C4.5** e **CART** para 
 
 ### Análise dos Resultados
 
-**🏆 ID3 - Melhor Performance Geral**
+**ID3 - Melhor Performance Geral**
 - **Melhor acurácia**: 81.6% no conjunto de teste
 - **Mais rápido para treinar**: ~11 segundos
 - **Limitação**: Apenas features categóricas (requer discretização)
 
-**🔧 C4.5 - Mais Flexível**
+**C4.5 - Mais Flexível**
 - **Suporte nativo** a features categóricas e contínuas
 - **Poda automática** para evitar overfitting
 - **Mais lento**: ~139 segundos (overhead do gain ratio)
@@ -73,7 +73,7 @@ decision-trees/
 └── README.md                      # Documentação principal
 ```
 
-## 🔧 Características Técnicas
+## Características Técnicas
 
 ### Preprocessamento Inteligente
 - **Limpeza automática** do dataset Titanic
@@ -125,7 +125,7 @@ importance = model.get_feature_importance()
 print(importance)  # {'Sex': 0.45, 'Age': 0.32, ...}
 ```
 
-## 📈 Insights dos Experimentos
+## Insights dos Experimentos
 
 ### Features Mais Importantes
 
@@ -151,7 +151,7 @@ print(importance)  # {'Sex': 0.45, 'Age': 0.32, ...}
 3. **CART foi mais consistente** com splits binários simples
 4. **Discretização** pode ser mais efetiva que valores contínuos para este dataset
 
-## 🚀 Como Executar
+## Como Executar
 
 ### 1. Instalar Dependências
 ```bash
@@ -171,7 +171,7 @@ python run_all_titanic.py
 - **Métricas**: `outputs/metrics/*.txt`
 - **Comparação**: `outputs/metrics/comparison_report.txt`
 
-## 🎓 Valor Educacional
+## Valor Educacional
 
 Este projeto oferece:
 
@@ -194,5 +194,5 @@ Esta biblioteca serve como base sólida para entender árvores de decisão e pod
 
 ---
 
-**Developed with ❤️ for educational purposes**
+**Developed for educational purposes**
 **Total de linhas de código: ~2000+ linhas implementadas do zero**

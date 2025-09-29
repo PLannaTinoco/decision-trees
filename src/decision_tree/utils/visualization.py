@@ -405,11 +405,11 @@ if __name__ == "__main__":
     # Testar conversão para texto
     text = tree_to_text(root, feature_names=['idade'], class_names=['não', 'sim'])
     assert len(text) > 0, "Conversão para texto falhou"
-    print("✓ Conversão para texto funcionando")
+    print("[OK] Conversão para texto funcionando")
     
     # Testar conversão para regras
     rules = tree_to_rules(root, feature_names=['idade'], class_names=['não', 'sim'])
     assert len(rules) >= 2, "Conversão para regras falhou"
-    print("✓ Conversão para regras funcionando")
+    print("[OK] Conversão para regras funcionando")
     
     print("\nTodos os testes de visualização passaram!")

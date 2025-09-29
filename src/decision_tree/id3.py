@@ -454,4 +454,4 @@ if __name__ == "__main__":
     importance = model.get_feature_importance()
     print(f"Importância das features: {importance}")
     
-    print("✓ Teste ID3 concluído com sucesso!")
+    print("[OK] Teste ID3 concluído com sucesso!")

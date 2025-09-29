@@ -37,7 +37,7 @@ def ensure_output_dirs():
     for dir_path in output_dirs:
         full_path = os.path.join(os.path.dirname(__file__), dir_path)
         os.makedirs(full_path, exist_ok=True)
-        print(f"✓ Diretório criado/verificado: {full_path}")
+        print(f"[OK] Diretório criado/verificado: {full_path}")
 
 
 def load_and_prepare_data():
@@ -163,12 +163,12 @@ def save_model_artifacts(model, model_name, metrics):
         # Salvar árvore em formato texto
         tree_path = os.path.join(base_path, 'trees', f'{model_name.lower()}_tree.txt')
         model.export_text(tree_path)
-        print(f"✓ Árvore salva: {tree_path}")
+        print(f"[OK] Árvore salva: {tree_path}")
         
         # Salvar visualização da árvore
         viz_path = os.path.join(base_path, 'visualizations', f'{model_name.lower()}_tree.png')
         model.save_plot(viz_path)
-        print(f"✓ Visualização salva: {viz_path}")
+        print(f"[OK] Visualização salva: {viz_path}")
         
     except Exception as e:
         print(f"⚠ Erro ao salvar artefatos do {model_name}: {e}")
@@ -200,7 +200,7 @@ def save_model_artifacts(model, model_name, metrics):
             for feature, score in sorted(importance.items(), key=lambda x: x[1], reverse=True):
                 f.write(f"  {feature}: {score:.3f}\\n")
         
-        print(f"✓ Métricas salvas: {metrics_path}")
+        print(f"[OK] Métricas salvas: {metrics_path}")
         
     except Exception as e:
         print(f"⚠ Erro ao salvar métricas do {model_name}: {e}")
@@ -285,7 +285,7 @@ def create_comparison_report(all_metrics, feature_info):
                     f.write(f"    {feature}: {score:.3f}\\n")
                 f.write("\\n")
         
-        print(f"✓ Relatório comparativo salvo: {report_path}")
+        print(f"[OK] Relatório comparativo salvo: {report_path}")
         
     except Exception as e:
         print(f"⚠ Erro ao salvar relatório comparativo: {e}")
@@ -350,7 +350,7 @@ def create_comparison_plots(all_metrics):
         # Salvar gráfico
         plot_path = os.path.join(os.path.dirname(__file__), '..', 'outputs', 'visualizations', 'algorithm_comparison.png')
         plt.savefig(plot_path, dpi=300, bbox_inches='tight')
-        print(f"✓ Gráficos comparativos salvos: {plot_path}")
+        print(f"[OK] Gráficos comparativos salvos: {plot_path}")
         
     except Exception as e:
         print(f"⚠ Erro ao criar gráficos comparativos: {e}")
@@ -394,7 +394,7 @@ def main():
     all_metrics = []
     
     # ========== ID3 ==========
-    print("\\n" + "🌳" * 20)
+    print("\\n" + "=" * 60)
     print("Algoritmo ID3 - Apenas features categóricas")
     id3_model = ID3(
         max_depth=10,
@@ -445,13 +445,13 @@ def main():
     # ========== RELATÓRIO FINAL ==========
     create_comparison_report(all_metrics, feature_info)  
     
-    print("\\n" + "🎉" * 30)
+    print("\\n" + "=" * 60)
     print("EXECUÇÃO CONCLUÍDA COM SUCESSO!")
-    print("🎉" * 30)
+    print("=" * 60)
     print("\\nArtefatos gerados:")
-    print("📁 outputs/trees/ - Árvores em formato texto")
-    print("📁 outputs/visualizations/ - Gráficos das árvores")
-    print("📁 outputs/metrics/ - Métricas detalhadas e comparação")
+    print("* outputs/trees/ - Árvores em formato texto")
+    print("* outputs/visualizations/ - Gráficos das árvores")
+    print("* outputs/metrics/ - Métricas detalhadas e comparação")
     print("\\nPara visualizar os resultados, consulte os arquivos gerados.")
 
 
@@ -470,6 +470,6 @@ if __name__ == "__main__":
     except KeyboardInterrupt:
         print("\\n\\n⚠ Execução interrompida pelo usuário.")
     except Exception as e:
-        print(f"\\n\\n❌ Erro durante a execução: {e}")
+        print(f"\\n\\n[ERRO] Erro durante a execução: {e}")
         import traceback
         traceback.print_exc()

@@ -366,7 +366,7 @@ if __name__ == "__main__":
     
     assert split_multi is not None, "Split categórico multi-ramo falhou"
     assert split_binary is not None, "Split categórico binário falhou"
-    print("✓ Splits categóricos funcionando")
+    print("[OK] Splits categóricos funcionando")
     
     # Teste 2: Split contínuo
     X_cont = pd.Series([1.0, 2.0, 3.0, 4.0, 5.0, 6.0])
@@ -375,7 +375,7 @@ if __name__ == "__main__":
     split_cont = best_split_continuous(X_cont, y_cont, "information_gain")
     assert split_cont is not None, "Split contínuo falhou"
     assert 3.0 < split_cont['threshold'] < 4.0, "Threshold incorreto"
-    print("✓ Splits contínuos funcionando")
+    print("[OK] Splits contínuos funcionando")
     
     # Teste 3: Escolha do melhor atributo
     X_test = pd.DataFrame({
@@ -386,6 +386,6 @@ if __name__ == "__main__":
     
     best = choose_best_attribute(X_test, y_test, criterion="information_gain")
     assert best is not None, "Escolha de melhor atributo falhou"
-    print("✓ Escolha de melhor atributo funcionando")
+    print("[OK] Escolha de melhor atributo funcionando")
     
     print("\nTodos os testes de busca de splits passaram!")

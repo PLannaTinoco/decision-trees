@@ -15,7 +15,7 @@ def test_basic_functionality():
     """
     Teste básico da funcionalidade da biblioteca.
     """
-    print("🔍 Testando biblioteca de árvores de decisão...")
+    print("Testando biblioteca de árvores de decisão...")
     
     # Carregar dados pequenos para teste rápido
     try:
@@ -29,10 +29,10 @@ def test_basic_functionality():
         X = df_sample[feature_cols]
         y = df_sample['Survived']
         
-        print(f"✓ Dados carregados: {len(X)} amostras")
+        print(f"[OK] Dados carregados: {len(X)} amostras")
         
         # Teste ID3
-        print("\\n🌳 Testando ID3...")
+        print("\\nTestando ID3...")
         X_id3 = discretize_for_id3(X.copy())
         df_id3 = X_id3.copy()
         df_id3['Survived'] = y
@@ -41,7 +41,7 @@ def test_basic_functionality():
         id3 = ID3(max_depth=5, min_samples_split=2)
         id3.fit(X_train, y_train)
         pred_id3 = id3.predict(X_test)
-        print(f"✓ ID3 executado: {len(pred_id3)} predições")
+        print(f"[OK] ID3 executado: {len(pred_id3)} predições")
         
         # Teste C4.5
         print("\\n🌲 Testando C4.5...")
@@ -52,22 +52,22 @@ def test_basic_functionality():
         c45 = C45(max_depth=5, min_samples_split=2, pruning=False)  # Sem poda para teste rápido
         c45.fit(X_train, y_train)
         pred_c45 = c45.predict(X_test)
-        print(f"✓ C4.5 executado: {len(pred_c45)} predições")
+        print(f"[OK] C4.5 executado: {len(pred_c45)} predições")
         
         # Teste CART
         print("\\n🎋 Testando CART...")
         cart = CART(max_depth=5, min_samples_split=2, ccp_alpha=0.0)  # Sem poda para teste rápido
         cart.fit(X_train, y_train)
         pred_cart = cart.predict(X_test)
-        print(f"✓ CART executado: {len(pred_cart)} predições")
+        print(f"[OK] CART executado: {len(pred_cart)} predições")
         
-        print("\\n🎉 Todos os algoritmos funcionando corretamente!")
-        print("✅ Biblioteca pronta para uso!")
+        print("\\nTodos os algoritmos funcionando corretamente!")
+        print("Biblioteca pronta para uso!")
         
         return True
         
     except Exception as e:
-        print(f"❌ Erro no teste: {e}")
+        print(f"[ERRO] Erro no teste: {e}")
         import traceback
         traceback.print_exc()
         return False

@@ -217,16 +217,16 @@ if __name__ == "__main__":
     # Tentar carregar dados de exemplo (se existirem)
     try:
         df = load_titanic()
-        print("✓ Carregamento funcionando")
+        print("[OK] Carregamento funcionando")
         
         df_clean = clean_titanic(df)
-        print("✓ Limpeza funcionando")
+        print("[OK] Limpeza funcionando")
         
         df_disc = discretize_for_id3(df_clean)
-        print("✓ Discretização funcionando")
+        print("[OK] Discretização funcionando")
         
         X_train, X_test, y_train, y_test = split_data(df_clean)
-        print("✓ Split funcionando")
+        print("[OK] Split funcionando")
         
         print("\nTodos os testes passaram!")
         
