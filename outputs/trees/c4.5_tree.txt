@@ -1,0 +1,78 @@
+ÁRVORE DE DECISÃO
+==================================================
+
+Estrutura hierárquica:
+-------------------------
+Sex:
+  Se Sex = 0:
+    Age:
+      Se Age = <=:
+        Predição: 1 {1: 5}
+      Se Age = >:
+        Age:
+          Se Age = <=:
+            Fare:
+              Se Fare = <=:
+                Age:
+                  Se Age = <=:
+                    Predição: 1 {1: 8, 0: 2}
+                  Se Age = >:
+                    Fare:
+                      Se Fare = <=:
+                        Predição: 0 {0: 343, 1: 51}
+                      Se Fare = >:
+                        Age:
+                          Se Age = <=:
+                            Predição: 1 {1: 2}
+                          Se Age = >:
+                            Predição: 0 {1: 17, 0: 29}
+              Se Fare = >:
+                Predição: 0 {1: 79, 0: 374}
+          Se Age = >:
+            Predição: 0 {1: 80, 0: 374}
+  Se Sex = 1:
+    Fare:
+      Se Fare = <=:
+        Predição: 1 {1: 188, 0: 65}
+      Se Fare = >:
+        Pclass:
+          Se Pclass = 3:
+            Fare:
+              Se Fare = <=:
+                Fare:
+                  Se Fare = <=:
+                    Predição: 1 {1: 6}
+                  Se Fare = >:
+                    Age:
+                      Se Age = <=:
+                        Predição: 1 {1: 3}
+                      Se Age = >:
+                        Fare:
+                          Se Fare = <=:
+                            Predição: 0 {1: 47, 0: 50}
+                          Se Fare = >:
+                            Predição: 1 {1: 2}
+              Se Fare = >:
+                Predição: 0 {0: 7}
+          Se Pclass = 2:
+            Predição: 1 {1: 53, 0: 5}
+          Se Pclass = 1:
+            Predição: 1 {1: 77, 0: 2}
+
+Regras de decisão:
+--------------------
+1. SE Sex = 0 E Age = <= ENTÃO Classe = 1 (confiança: 1.00, amostras: 5)
+2. SE Sex = 0 E Age = > E Age = <= E Fare = <= E Age = <= ENTÃO Classe = 1 (confiança: 0.80, amostras: 10)
+3. SE Sex = 0 E Age = > E Age = <= E Fare = <= E Age = > E Fare = <= ENTÃO Classe = 0 (confiança: 0.87, amostras: 394)
+4. SE Sex = 0 E Age = > E Age = <= E Fare = <= E Age = > E Fare = > E Age = <= ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+5. SE Sex = 0 E Age = > E Age = <= E Fare = <= E Age = > E Fare = > E Age = > ENTÃO Classe = 0 (confiança: 0.63, amostras: 46)
+6. SE Sex = 0 E Age = > E Age = <= E Fare = > ENTÃO Classe = 0 (confiança: 0.83, amostras: 453)
+7. SE Sex = 0 E Age = > E Age = > ENTÃO Classe = 0 (confiança: 0.82, amostras: 454)
+8. SE Sex = 1 E Fare = <= ENTÃO Classe = 1 (confiança: 0.74, amostras: 253)
+9. SE Sex = 1 E Fare = > E Pclass = 3 E Fare = <= E Fare = <= ENTÃO Classe = 1 (confiança: 1.00, amostras: 6)
+10. SE Sex = 1 E Fare = > E Pclass = 3 E Fare = <= E Fare = > E Age = <= ENTÃO Classe = 1 (confiança: 1.00, amostras: 3)
+11. SE Sex = 1 E Fare = > E Pclass = 3 E Fare = <= E Fare = > E Age = > E Fare = <= ENTÃO Classe = 0 (confiança: 0.52, amostras: 97)
+12. SE Sex = 1 E Fare = > E Pclass = 3 E Fare = <= E Fare = > E Age = > E Fare = > ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+13. SE Sex = 1 E Fare = > E Pclass = 3 E Fare = > ENTÃO Classe = 0 (confiança: 1.00, amostras: 7)
+14. SE Sex = 1 E Fare = > E Pclass = 2 ENTÃO Classe = 1 (confiança: 0.91, amostras: 58)
+15. SE Sex = 1 E Fare = > E Pclass = 1 ENTÃO Classe = 1 (confiança: 0.97, amostras: 79)

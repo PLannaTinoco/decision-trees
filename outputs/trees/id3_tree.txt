@@ -1,0 +1,647 @@
+ÁRVORE DE DECISÃO
+==================================================
+
+Estrutura hierárquica:
+-------------------------
+Sex:
+  Se Sex = 0:
+    Fare_disc:
+      Se Fare_disc = Fare_bin_4:
+        SibSp:
+          Se SibSp = 0:
+            Pclass:
+              Se Pclass = 3:
+                Age_disc:
+                  Se Age_disc = Age_bin_2:
+                    Predição: 1 {1: 2}
+                  Se Age_disc = Age_bin_1:
+                    Predição: 1 {1: 1, 0: 1}
+                  Se Age_disc = Age_bin_3:
+                    Predição: 1 {1: 2}
+              Se Pclass = 1:
+                Age_disc:
+                  Se Age_disc = Age_bin_2:
+                    Predição: 0 {0: 5}
+                  Se Age_disc = Age_bin_0:
+                    Predição: 1 {1: 2}
+                  Se Age_disc = Age_bin_1:
+                    Embarked:
+                      Se Embarked = 0:
+                        Parch:
+                          Se Parch = 0:
+                            Predição: 0 {0: 2, 1: 1}
+                          Se Parch = 1:
+                            Predição: 0 {0: 1, 1: 1}
+                          Se Parch = 2:
+                            Predição: 0 {0: 1}
+                      Se Embarked = 2:
+                        Predição: 0 {0: 2}
+                  Se Age_disc = Age_bin_4:
+                    Predição: 0 {0: 7}
+                  Se Age_disc = Age_bin_3:
+                    Predição: 0 {0: 3, 1: 1}
+              Se Pclass = 2:
+                Predição: 0 {0: 2}
+          Se SibSp = 8:
+            Predição: 0 {0: 3}
+          Se SibSp = 1:
+            Parch:
+              Se Parch = 0:
+                Age_disc:
+                  Se Age_disc = Age_bin_4:
+                    Embarked:
+                      Se Embarked = 2:
+                        Predição: 0 {0: 2, 1: 1}
+                      Se Embarked = 0:
+                        Predição: 1 {1: 3, 0: 1}
+                  Se Age_disc = Age_bin_0:
+                    Predição: 0 {0: 2}
+                  Se Age_disc = Age_bin_1:
+                    Predição: 1 {0: 1, 1: 2}
+                  Se Age_disc = Age_bin_3:
+                    Predição: 0 {0: 1, 1: 1}
+              Se Parch = 4:
+                Predição: 0 {0: 1}
+              Se Parch = 1:
+                Predição: 0 {0: 1, 1: 1}
+              Se Parch = 2:
+                Predição: 1 {1: 2}
+          Se SibSp = 5:
+            Predição: 0 {0: 3}
+          Se SibSp = 2:
+            Predição: 0 {1: 1, 0: 3}
+      Se Fare_disc = Fare_bin_0:
+        Age_disc:
+          Se Age_disc = Age_bin_2:
+            Pclass:
+              Se Pclass = 2:
+                Predição: 0 {0: 6}
+              Se Pclass = 3:
+                SibSp:
+                  Se SibSp = 0:
+                    Embarked:
+                      Se Embarked = 1:
+                        Predição: 0 {1: 2, 0: 8}
+                      Se Embarked = 2:
+                        Predição: 0 {0: 8, 1: 1}
+                      Se Embarked = 0:
+                        Predição: 0 {0: 9, 1: 1}
+                  Se SibSp = 1:
+                    Predição: 0 {0: 2}
+              Se Pclass = 1:
+                Predição: 0 {0: 2}
+          Se Age_disc = Age_bin_1:
+            SibSp:
+              Se SibSp = 0:
+                Embarked:
+                  Se Embarked = 2:
+                    Predição: 0 {0: 18, 1: 2}
+                  Se Embarked = 1:
+                    Predição: 0 {0: 1}
+                  Se Embarked = 0:
+                    Predição: 0 {0: 2}
+              Se SibSp = 1:
+                Predição: 0 {0: 2, 1: 1}
+          Se Age_disc = Age_bin_4:
+            Predição: 0 {0: 20}
+          Se Age_disc = Age_bin_0:
+            Embarked:
+              Se Embarked = 2:
+                Predição: 0 {0: 10}
+              Se Embarked = 0:
+                Predição: 0 {0: 2, 1: 1}
+          Se Age_disc = Age_bin_3:
+            Embarked:
+              Se Embarked = 2:
+                Pclass:
+                  Se Pclass = 3:
+                    Predição: 0 {0: 9, 1: 1}
+                  Se Pclass = 1:
+                    Predição: 0 {0: 2}
+              Se Embarked = 1:
+                Predição: 0 {0: 1}
+              Se Embarked = 0:
+                Predição: 0 {0: 2}
+      Se Fare_disc = Fare_bin_1:
+        Age_disc:
+          Se Age_disc = Age_bin_1:
+            Predição: 0 {0: 28, 1: 1}
+          Se Age_disc = Age_bin_0:
+            Embarked:
+              Se Embarked = 2:
+                SibSp:
+                  Se SibSp = 0:
+                    Pclass:
+                      Se Pclass = 2:
+                        Predição: 1 {1: 1, 0: 1}
+                      Se Pclass = 3:
+                        Predição: 0 {1: 3, 0: 16}
+                  Se SibSp = 1:
+                    Predição: 1 {1: 1}
+              Se Embarked = 0:
+                Predição: 1 {1: 1}
+          Se Age_disc = Age_bin_4:
+            Pclass:
+              Se Pclass = 3:
+                Parch:
+                  Se Parch = 1:
+                    Predição: 0 {0: 1}
+                  Se Parch = 0:
+                    Predição: 0 {0: 8, 1: 3}
+              Se Pclass = 2:
+                Predição: 0 {0: 2}
+          Se Age_disc = Age_bin_2:
+            Predição: 0 {0: 28, 1: 1}
+          Se Age_disc = Age_bin_3:
+            Pclass:
+              Se Pclass = 3:
+                Embarked:
+                  Se Embarked = 2:
+                    SibSp:
+                      Se SibSp = 0:
+                        Predição: 0 {0: 12, 1: 4}
+                      Se SibSp = 2:
+                        Predição: 0 {0: 1}
+                  Se Embarked = 0:
+                    Predição: 0 {0: 3}
+              Se Pclass = 2:
+                Predição: 0 {0: 5}
+      Se Fare_disc = Fare_bin_3:
+        SibSp:
+          Se SibSp = 0:
+            Pclass:
+              Se Pclass = 1:
+                Age_disc:
+                  Se Age_disc = Age_bin_4:
+                    Predição: 0 {1: 8, 0: 13}
+                  Se Age_disc = Age_bin_1:
+                    Predição: 1 {1: 2}
+                  Se Age_disc = Age_bin_2:
+                    Embarked:
+                      Se Embarked = 2:
+                        Predição: 0 {1: 3, 0: 5}
+                      Se Embarked = 0:
+                        Predição: 0 {1: 1, 0: 3}
+                  Se Age_disc = Age_bin_3:
+                    Parch:
+                      Se Parch = 0:
+                        Predição: 1 {1: 4}
+                      Se Parch = 1:
+                        Predição: 0 {0: 1}
+              Se Pclass = 2:
+                Age_disc:
+                  Se Age_disc = Age_bin_0:
+                    Predição: 1 {0: 1, 1: 2}
+                  Se Age_disc = Age_bin_1:
+                    Predição: 0 {0: 2}
+                  Se Age_disc = Age_bin_4:
+                    Predição: 0 {0: 2}
+                  Se Age_disc = Age_bin_3:
+                    Predição: 0 {0: 2}
+              Se Pclass = 3:
+                Predição: 0 {0: 3}
+          Se SibSp = 3:
+            Predição: 0 {0: 3}
+          Se SibSp = 1:
+            Age_disc:
+              Se Age_disc = Age_bin_3:
+                Embarked:
+                  Se Embarked = 0:
+                    Predição: 0 {0: 2}
+                  Se Embarked = 2:
+                    Predição: 0 {1: 1, 0: 3}
+              Se Age_disc = Age_bin_4:
+                Predição: 0 {0: 7}
+              Se Age_disc = Age_bin_2:
+                Predição: 0 {0: 3}
+              Se Age_disc = Age_bin_0:
+                Predição: 0 {0: 2, 1: 2}
+          Se SibSp = 4:
+            Parch:
+              Se Parch = 1:
+                Predição: 0 {0: 7}
+              Se Parch = 2:
+                Predição: 0 {1: 1, 0: 2}
+          Se SibSp = 2:
+            Predição: 1 {1: 2}
+      Se Fare_disc = Fare_bin_2:
+        Age_disc:
+          Se Age_disc = Age_bin_3:
+            SibSp:
+              Se SibSp = 1:
+                Predição: 0 {0: 7}
+              Se SibSp = 0:
+                Embarked:
+                  Se Embarked = 2:
+                    Predição: 0 {0: 6, 1: 2}
+                  Se Embarked = 0:
+                    Predição: 0 {0: 1}
+          Se Age_disc = Age_bin_4:
+            Embarked:
+              Se Embarked = 2:
+                Predição: 0 {0: 9, 1: 1}
+              Se Embarked = 1:
+                Predição: 0 {0: 2}
+          Se Age_disc = Age_bin_1:
+            Embarked:
+              Se Embarked = 2:
+                Predição: 0 {0: 14}
+              Se Embarked = 0:
+                Predição: 0 {0: 3, 1: 1}
+          Se Age_disc = Age_bin_2:
+            Embarked:
+              Se Embarked = 1:
+                Predição: 0 {0: 3}
+              Se Embarked = 0:
+                Predição: 0 {0: 2, 1: 2}
+              Se Embarked = 2:
+                Predição: 0 {0: 7}
+          Se Age_disc = Age_bin_0:
+            SibSp:
+              Se SibSp = 1:
+                Pclass:
+                  Se Pclass = 3:
+                    Embarked:
+                      Se Embarked = 2:
+                        Predição: 0 {0: 2, 1: 2}
+                      Se Embarked = 0:
+                        Predição: 1 {1: 2}
+                  Se Pclass = 2:
+                    Predição: 1 {1: 3}
+              Se SibSp = 0:
+                Parch:
+                  Se Parch = 1:
+                    Predição: 1 {1: 1}
+                  Se Parch = 0:
+                    Predição: 0 {0: 5}
+              Se SibSp = 3:
+                Predição: 0 {0: 1}
+  Se Sex = 1:
+    Pclass:
+      Se Pclass = 3:
+        Embarked:
+          Se Embarked = 2:
+            Age_disc:
+              Se Age_disc = Age_bin_0:
+                SibSp:
+                  Se SibSp = 0:
+                    Fare_disc:
+                      Se Fare_disc = Fare_bin_1:
+                        Predição: 1 {1: 2, 0: 2}
+                      Se Fare_disc = Fare_bin_0:
+                        Predição: 0 {0: 2, 1: 1}
+                      Se Fare_disc = Fare_bin_2:
+                        Predição: 1 {1: 2}
+                      Se Fare_disc = Fare_bin_3:
+                        Predição: 1 {1: 1, 0: 1}
+                  Se SibSp = 1:
+                    Fare_disc:
+                      Se Fare_disc = Fare_bin_0:
+                        Predição: 1 {1: 1}
+                      Se Fare_disc = Fare_bin_1:
+                        Predição: 0 {0: 1}
+                      Se Fare_disc = Fare_bin_2:
+                        Predição: 1 {0: 1, 1: 2}
+                  Se SibSp = 3:
+                    Predição: 0 {0: 3}
+                  Se SibSp = 4:
+                    Fare_disc:
+                      Se Fare_disc = Fare_bin_3:
+                        Predição: 0 {0: 3, 1: 1}
+                      Se Fare_disc = Fare_bin_1:
+                        Predição: 1 {1: 1}
+                  Se SibSp = 2:
+                    Predição: 0 {0: 1}
+              Se Age_disc = Age_bin_3:
+                Fare_disc:
+                  Se Fare_disc = Fare_bin_2:
+                    Predição: 1 {0: 1, 1: 3}
+                  Se Fare_disc = Fare_bin_0:
+                    Predição: 0 {0: 1}
+                  Se Fare_disc = Fare_bin_1:
+                    Predição: 0 {1: 1, 0: 2}
+                  Se Fare_disc = Fare_bin_3:
+                    Predição: 1 {1: 1}
+              Se Age_disc = Age_bin_1:
+                SibSp:
+                  Se SibSp = 1:
+                    Predição: 0 {0: 4}
+                  Se SibSp = 0:
+                    Fare_disc:
+                      Se Fare_disc = Fare_bin_1:
+                        Predição: 0 {0: 3, 1: 1}
+                      Se Fare_disc = Fare_bin_0:
+                        Predição: 1 {1: 5, 0: 1}
+                      Se Fare_disc = Fare_bin_2:
+                        Predição: 1 {1: 2, 0: 1}
+                  Se SibSp = 2:
+                    Predição: 0 {0: 1}
+              Se Age_disc = Age_bin_2:
+                Fare_disc:
+                  Se Fare_disc = Fare_bin_3:
+                    Predição: 0 {0: 3}
+                  Se Fare_disc = Fare_bin_1:
+                    Predição: 0 {0: 2}
+                  Se Fare_disc = Fare_bin_4:
+                    Predição: 0 {0: 2}
+                  Se Fare_disc = Fare_bin_2:
+                    Predição: 1 {1: 1, 0: 1}
+                  Se Fare_disc = Fare_bin_0:
+                    Predição: 0 {0: 1}
+              Se Age_disc = Age_bin_4:
+                Fare_disc:
+                  Se Fare_disc = Fare_bin_3:
+                    Predição: 0 {0: 4}
+                  Se Fare_disc = Fare_bin_2:
+                    Predição: 0 {0: 2}
+                  Se Fare_disc = Fare_bin_1:
+                    Predição: 1 {1: 1}
+                  Se Fare_disc = Fare_bin_0:
+                    Predição: 0 {0: 1}
+                  Se Fare_disc = Fare_bin_4:
+                    Predição: 0 {0: 1}
+          Se Embarked = 1:
+            Age_disc:
+              Se Age_disc = Age_bin_2:
+                Fare_disc:
+                  Se Fare_disc = Fare_bin_0:
+                    Predição: 1 {0: 1, 1: 8}
+                  Se Fare_disc = Fare_bin_2:
+                    Predição: 1 {1: 1}
+                  Se Fare_disc = Fare_bin_1:
+                    Predição: 1 {1: 3, 0: 1}
+                  Se Fare_disc = Fare_bin_3:
+                    Predição: 1 {1: 2}
+              Se Age_disc = Age_bin_0:
+                Fare_disc:
+                  Se Fare_disc = Fare_bin_0:
+                    Predição: 1 {0: 1, 1: 2}
+                  Se Fare_disc = Fare_bin_1:
+                    Predição: 1 {1: 2}
+              Se Age_disc = Age_bin_3:
+                Predição: 0 {0: 2}
+              Se Age_disc = Age_bin_4:
+                Predição: 0 {0: 1}
+              Se Age_disc = Age_bin_1:
+                Predição: 1 {1: 1}
+          Se Embarked = 0:
+            Fare_disc:
+              Se Fare_disc = Fare_bin_0:
+                Predição: 1 {1: 4}
+              Se Fare_disc = Fare_bin_2:
+                SibSp:
+                  Se SibSp = 0:
+                    Parch:
+                      Se Parch = 2:
+                        Predição: 1 {1: 2, 0: 1}
+                      Se Parch = 0:
+                        Predição: 0 {0: 1}
+                      Se Parch = 1:
+                        Predição: 0 {1: 1, 0: 2}
+                      Se Parch = 3:
+                        Predição: 1 {1: 1}
+                  Se SibSp = 2:
+                    Predição: 1 {1: 2}
+                  Se SibSp = 1:
+                    Predição: 0 {0: 3, 1: 1}
+              Se Fare_disc = Fare_bin_3:
+                Predição: 1 {1: 2}
+      Se Pclass = 2:
+        Age_disc:
+          Se Age_disc = Age_bin_3:
+            Fare_disc:
+              Se Fare_disc = Fare_bin_3:
+                Predição: 1 {1: 5}
+              Se Fare_disc = Fare_bin_2:
+                Predição: 1 {1: 4, 0: 1}
+              Se Fare_disc = Fare_bin_1:
+                Predição: 1 {1: 1}
+          Se Age_disc = Age_bin_4:
+            Fare_disc:
+              Se Fare_disc = Fare_bin_2:
+                Predição: 1 {1: 6}
+              Se Fare_disc = Fare_bin_3:
+                Parch:
+                  Se Parch = 1:
+                    Predição: 1 {1: 3}
+                  Se Parch = 0:
+                    Predição: 1 {1: 1, 0: 1}
+                  Se Parch = 3:
+                    Predição: 1 {1: 1}
+              Se Fare_disc = Fare_bin_1:
+                Predição: 1 {1: 1, 0: 1}
+              Se Fare_disc = Fare_bin_4:
+                Predição: 1 {1: 1}
+          Se Age_disc = Age_bin_1:
+            SibSp:
+              Se SibSp = 1:
+                Embarked:
+                  Se Embarked = 2:
+                    Fare_disc:
+                      Se Fare_disc = Fare_bin_3:
+                        Predição: 1 {1: 3, 0: 1}
+                      Se Fare_disc = Fare_bin_2:
+                        Predição: 0 {0: 1}
+                      Se Fare_disc = Fare_bin_4:
+                        Predição: 1 {1: 1}
+                  Se Embarked = 0:
+                    Predição: 1 {1: 3}
+              Se SibSp = 2:
+                Predição: 1 {1: 2}
+              Se SibSp = 0:
+                Predição: 1 {1: 7}
+          Se Age_disc = Age_bin_0:
+            Predição: 1 {1: 10}
+          Se Age_disc = Age_bin_2:
+            Predição: 1 {1: 4}
+      Se Pclass = 1:
+        Age_disc:
+          Se Age_disc = Age_bin_3:
+            Predição: 1 {1: 22}
+          Se Age_disc = Age_bin_2:
+            Predição: 1 {1: 8}
+          Se Age_disc = Age_bin_4:
+            Fare_disc:
+              Se Fare_disc = Fare_bin_4:
+                Predição: 1 {1: 22}
+              Se Fare_disc = Fare_bin_3:
+                Embarked:
+                  Se Embarked = 2:
+                    Predição: 1 {1: 2}
+                  Se Embarked = 0:
+                    Predição: 1 {1: 2, 0: 1}
+          Se Age_disc = Age_bin_1:
+            Parch:
+              Se Parch = 2:
+                Predição: 1 {1: 2, 0: 1}
+              Se Parch = 0:
+                Predição: 1 {1: 8}
+              Se Parch = 1:
+                Predição: 1 {1: 1}
+          Se Age_disc = Age_bin_0:
+            Predição: 1 {1: 10}
+
+Regras de decisão:
+--------------------
+1. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 3 E Age_disc = Age_bin_2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+2. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 3 E Age_disc = Age_bin_1 ENTÃO Classe = 1 (confiança: 0.50, amostras: 2)
+3. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 3 E Age_disc = Age_bin_3 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+4. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 5)
+5. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+6. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_1 E Embarked = 0 E Parch = 0 ENTÃO Classe = 0 (confiança: 0.67, amostras: 3)
+7. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_1 E Embarked = 0 E Parch = 1 ENTÃO Classe = 0 (confiança: 0.50, amostras: 2)
+8. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_1 E Embarked = 0 E Parch = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+9. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_1 E Embarked = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+10. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_4 ENTÃO Classe = 0 (confiança: 1.00, amostras: 7)
+11. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_3 ENTÃO Classe = 0 (confiança: 0.75, amostras: 4)
+12. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 0 E Pclass = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+13. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 8 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+14. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 1 E Parch = 0 E Age_disc = Age_bin_4 E Embarked = 2 ENTÃO Classe = 0 (confiança: 0.67, amostras: 3)
+15. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 1 E Parch = 0 E Age_disc = Age_bin_4 E Embarked = 0 ENTÃO Classe = 1 (confiança: 0.75, amostras: 4)
+16. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 1 E Parch = 0 E Age_disc = Age_bin_0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+17. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 1 E Parch = 0 E Age_disc = Age_bin_1 ENTÃO Classe = 1 (confiança: 0.67, amostras: 3)
+18. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 1 E Parch = 0 E Age_disc = Age_bin_3 ENTÃO Classe = 0 (confiança: 0.50, amostras: 2)
+19. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 1 E Parch = 4 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+20. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 1 E Parch = 1 ENTÃO Classe = 0 (confiança: 0.50, amostras: 2)
+21. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 1 E Parch = 2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+22. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 5 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+23. SE Sex = 0 E Fare_disc = Fare_bin_4 E SibSp = 2 ENTÃO Classe = 0 (confiança: 0.75, amostras: 4)
+24. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_2 E Pclass = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 6)
+25. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_2 E Pclass = 3 E SibSp = 0 E Embarked = 1 ENTÃO Classe = 0 (confiança: 0.80, amostras: 10)
+26. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_2 E Pclass = 3 E SibSp = 0 E Embarked = 2 ENTÃO Classe = 0 (confiança: 0.89, amostras: 9)
+27. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_2 E Pclass = 3 E SibSp = 0 E Embarked = 0 ENTÃO Classe = 0 (confiança: 0.90, amostras: 10)
+28. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_2 E Pclass = 3 E SibSp = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+29. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_2 E Pclass = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+30. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_1 E SibSp = 0 E Embarked = 2 ENTÃO Classe = 0 (confiança: 0.90, amostras: 20)
+31. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_1 E SibSp = 0 E Embarked = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+32. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_1 E SibSp = 0 E Embarked = 0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+33. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_1 E SibSp = 1 ENTÃO Classe = 0 (confiança: 0.67, amostras: 3)
+34. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_4 ENTÃO Classe = 0 (confiança: 1.00, amostras: 20)
+35. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_0 E Embarked = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 10)
+36. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_0 E Embarked = 0 ENTÃO Classe = 0 (confiança: 0.67, amostras: 3)
+37. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_3 E Embarked = 2 E Pclass = 3 ENTÃO Classe = 0 (confiança: 0.90, amostras: 10)
+38. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_3 E Embarked = 2 E Pclass = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+39. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_3 E Embarked = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+40. SE Sex = 0 E Fare_disc = Fare_bin_0 E Age_disc = Age_bin_3 E Embarked = 0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+41. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_1 ENTÃO Classe = 0 (confiança: 0.97, amostras: 29)
+42. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_0 E Embarked = 2 E SibSp = 0 E Pclass = 2 ENTÃO Classe = 1 (confiança: 0.50, amostras: 2)
+43. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_0 E Embarked = 2 E SibSp = 0 E Pclass = 3 ENTÃO Classe = 0 (confiança: 0.84, amostras: 19)
+44. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_0 E Embarked = 2 E SibSp = 1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+45. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_0 E Embarked = 0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+46. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_4 E Pclass = 3 E Parch = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+47. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_4 E Pclass = 3 E Parch = 0 ENTÃO Classe = 0 (confiança: 0.73, amostras: 11)
+48. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_4 E Pclass = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+49. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_2 ENTÃO Classe = 0 (confiança: 0.97, amostras: 29)
+50. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_3 E Pclass = 3 E Embarked = 2 E SibSp = 0 ENTÃO Classe = 0 (confiança: 0.75, amostras: 16)
+51. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_3 E Pclass = 3 E Embarked = 2 E SibSp = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+52. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_3 E Pclass = 3 E Embarked = 0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+53. SE Sex = 0 E Fare_disc = Fare_bin_1 E Age_disc = Age_bin_3 E Pclass = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 5)
+54. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_4 ENTÃO Classe = 0 (confiança: 0.62, amostras: 21)
+55. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+56. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_2 E Embarked = 2 ENTÃO Classe = 0 (confiança: 0.62, amostras: 8)
+57. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_2 E Embarked = 0 ENTÃO Classe = 0 (confiança: 0.75, amostras: 4)
+58. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_3 E Parch = 0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 4)
+59. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 1 E Age_disc = Age_bin_3 E Parch = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+60. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 2 E Age_disc = Age_bin_0 ENTÃO Classe = 1 (confiança: 0.67, amostras: 3)
+61. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 2 E Age_disc = Age_bin_1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+62. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 2 E Age_disc = Age_bin_4 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+63. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 2 E Age_disc = Age_bin_3 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+64. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 0 E Pclass = 3 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+65. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 3 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+66. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 1 E Age_disc = Age_bin_3 E Embarked = 0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+67. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 1 E Age_disc = Age_bin_3 E Embarked = 2 ENTÃO Classe = 0 (confiança: 0.75, amostras: 4)
+68. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 1 E Age_disc = Age_bin_4 ENTÃO Classe = 0 (confiança: 1.00, amostras: 7)
+69. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 1 E Age_disc = Age_bin_2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+70. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 1 E Age_disc = Age_bin_0 ENTÃO Classe = 0 (confiança: 0.50, amostras: 4)
+71. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 4 E Parch = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 7)
+72. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 4 E Parch = 2 ENTÃO Classe = 0 (confiança: 0.67, amostras: 3)
+73. SE Sex = 0 E Fare_disc = Fare_bin_3 E SibSp = 2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+74. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_3 E SibSp = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 7)
+75. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_3 E SibSp = 0 E Embarked = 2 ENTÃO Classe = 0 (confiança: 0.75, amostras: 8)
+76. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_3 E SibSp = 0 E Embarked = 0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+77. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_4 E Embarked = 2 ENTÃO Classe = 0 (confiança: 0.90, amostras: 10)
+78. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_4 E Embarked = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+79. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_1 E Embarked = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 14)
+80. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_1 E Embarked = 0 ENTÃO Classe = 0 (confiança: 0.75, amostras: 4)
+81. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_2 E Embarked = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+82. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_2 E Embarked = 0 ENTÃO Classe = 0 (confiança: 0.50, amostras: 4)
+83. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_2 E Embarked = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 7)
+84. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_0 E SibSp = 1 E Pclass = 3 E Embarked = 2 ENTÃO Classe = 0 (confiança: 0.50, amostras: 4)
+85. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_0 E SibSp = 1 E Pclass = 3 E Embarked = 0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+86. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_0 E SibSp = 1 E Pclass = 2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 3)
+87. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_0 E SibSp = 0 E Parch = 1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+88. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_0 E SibSp = 0 E Parch = 0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 5)
+89. SE Sex = 0 E Fare_disc = Fare_bin_2 E Age_disc = Age_bin_0 E SibSp = 3 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+90. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 0 E Fare_disc = Fare_bin_1 ENTÃO Classe = 1 (confiança: 0.50, amostras: 4)
+91. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 0 E Fare_disc = Fare_bin_0 ENTÃO Classe = 0 (confiança: 0.67, amostras: 3)
+92. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 0 E Fare_disc = Fare_bin_2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+93. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 0 E Fare_disc = Fare_bin_3 ENTÃO Classe = 1 (confiança: 0.50, amostras: 2)
+94. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 1 E Fare_disc = Fare_bin_0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+95. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 1 E Fare_disc = Fare_bin_1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+96. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 1 E Fare_disc = Fare_bin_2 ENTÃO Classe = 1 (confiança: 0.67, amostras: 3)
+97. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 3 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+98. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 4 E Fare_disc = Fare_bin_3 ENTÃO Classe = 0 (confiança: 0.75, amostras: 4)
+99. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 4 E Fare_disc = Fare_bin_1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+100. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_0 E SibSp = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+101. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_3 E Fare_disc = Fare_bin_2 ENTÃO Classe = 1 (confiança: 0.75, amostras: 4)
+102. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_3 E Fare_disc = Fare_bin_0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+103. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_3 E Fare_disc = Fare_bin_1 ENTÃO Classe = 0 (confiança: 0.67, amostras: 3)
+104. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_3 E Fare_disc = Fare_bin_3 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+105. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_1 E SibSp = 1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 4)
+106. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_1 E SibSp = 0 E Fare_disc = Fare_bin_1 ENTÃO Classe = 0 (confiança: 0.75, amostras: 4)
+107. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_1 E SibSp = 0 E Fare_disc = Fare_bin_0 ENTÃO Classe = 1 (confiança: 0.83, amostras: 6)
+108. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_1 E SibSp = 0 E Fare_disc = Fare_bin_2 ENTÃO Classe = 1 (confiança: 0.67, amostras: 3)
+109. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_1 E SibSp = 2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+110. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_3 ENTÃO Classe = 0 (confiança: 1.00, amostras: 3)
+111. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_1 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+112. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_4 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+113. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_2 ENTÃO Classe = 1 (confiança: 0.50, amostras: 2)
+114. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+115. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_3 ENTÃO Classe = 0 (confiança: 1.00, amostras: 4)
+116. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+117. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+118. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+119. SE Sex = 1 E Pclass = 3 E Embarked = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_4 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+120. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_0 ENTÃO Classe = 1 (confiança: 0.89, amostras: 9)
+121. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+122. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_1 ENTÃO Classe = 1 (confiança: 0.75, amostras: 4)
+123. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_2 E Fare_disc = Fare_bin_3 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+124. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_0 E Fare_disc = Fare_bin_0 ENTÃO Classe = 1 (confiança: 0.67, amostras: 3)
+125. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_0 E Fare_disc = Fare_bin_1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+126. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_3 ENTÃO Classe = 0 (confiança: 1.00, amostras: 2)
+127. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_4 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+128. SE Sex = 1 E Pclass = 3 E Embarked = 1 E Age_disc = Age_bin_1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+129. SE Sex = 1 E Pclass = 3 E Embarked = 0 E Fare_disc = Fare_bin_0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 4)
+130. SE Sex = 1 E Pclass = 3 E Embarked = 0 E Fare_disc = Fare_bin_2 E SibSp = 0 E Parch = 2 ENTÃO Classe = 1 (confiança: 0.67, amostras: 3)
+131. SE Sex = 1 E Pclass = 3 E Embarked = 0 E Fare_disc = Fare_bin_2 E SibSp = 0 E Parch = 0 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+132. SE Sex = 1 E Pclass = 3 E Embarked = 0 E Fare_disc = Fare_bin_2 E SibSp = 0 E Parch = 1 ENTÃO Classe = 0 (confiança: 0.67, amostras: 3)
+133. SE Sex = 1 E Pclass = 3 E Embarked = 0 E Fare_disc = Fare_bin_2 E SibSp = 0 E Parch = 3 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+134. SE Sex = 1 E Pclass = 3 E Embarked = 0 E Fare_disc = Fare_bin_2 E SibSp = 2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+135. SE Sex = 1 E Pclass = 3 E Embarked = 0 E Fare_disc = Fare_bin_2 E SibSp = 1 ENTÃO Classe = 0 (confiança: 0.75, amostras: 4)
+136. SE Sex = 1 E Pclass = 3 E Embarked = 0 E Fare_disc = Fare_bin_3 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+137. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_3 E Fare_disc = Fare_bin_3 ENTÃO Classe = 1 (confiança: 1.00, amostras: 5)
+138. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_3 E Fare_disc = Fare_bin_2 ENTÃO Classe = 1 (confiança: 0.80, amostras: 5)
+139. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_3 E Fare_disc = Fare_bin_1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+140. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 6)
+141. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_3 E Parch = 1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 3)
+142. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_3 E Parch = 0 ENTÃO Classe = 1 (confiança: 0.50, amostras: 2)
+143. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_3 E Parch = 3 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+144. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_1 ENTÃO Classe = 1 (confiança: 0.50, amostras: 2)
+145. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_4 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+146. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_1 E SibSp = 1 E Embarked = 2 E Fare_disc = Fare_bin_3 ENTÃO Classe = 1 (confiança: 0.75, amostras: 4)
+147. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_1 E SibSp = 1 E Embarked = 2 E Fare_disc = Fare_bin_2 ENTÃO Classe = 0 (confiança: 1.00, amostras: 1)
+148. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_1 E SibSp = 1 E Embarked = 2 E Fare_disc = Fare_bin_4 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+149. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_1 E SibSp = 1 E Embarked = 0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 3)
+150. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_1 E SibSp = 2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+151. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_1 E SibSp = 0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 7)
+152. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 10)
+153. SE Sex = 1 E Pclass = 2 E Age_disc = Age_bin_2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 4)
+154. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_3 ENTÃO Classe = 1 (confiança: 1.00, amostras: 22)
+155. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 8)
+156. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_4 ENTÃO Classe = 1 (confiança: 1.00, amostras: 22)
+157. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_3 E Embarked = 2 ENTÃO Classe = 1 (confiança: 1.00, amostras: 2)
+158. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_4 E Fare_disc = Fare_bin_3 E Embarked = 0 ENTÃO Classe = 1 (confiança: 0.67, amostras: 3)
+159. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_1 E Parch = 2 ENTÃO Classe = 1 (confiança: 0.67, amostras: 3)
+160. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_1 E Parch = 0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 8)
+161. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_1 E Parch = 1 ENTÃO Classe = 1 (confiança: 1.00, amostras: 1)
+162. SE Sex = 1 E Pclass = 1 E Age_disc = Age_bin_0 ENTÃO Classe = 1 (confiança: 1.00, amostras: 10)
